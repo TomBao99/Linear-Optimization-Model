@@ -31,7 +31,8 @@ Model and optimize annual return across four loan categories for **Fort Mitchell
 
 ## Sensitivity Analysis (Commercial Rate: 2% to 7%)
 
-![Commercial Rate Sensitivity](commercial_sensitivity.png)
+![Commercial Rate Sensitivity](<img width="964" height="361" alt="commercial sensivity" src="https://github.com/user-attachments/assets/50dceda2-c3e5-489f-aab7-a25412ead74e" />
+)
 
 - From **2% to 3%**, the optimal objective value remains flat at **$432,500.00**.
 - Moving from **3% to 4%** increases the optimal value at a rate of **$27,500** per percentage point (to **$460,000.00**).
